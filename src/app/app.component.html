@@ -1,0 +1,17 @@
+<main>
+  <app-learning-resources />
+
+  <hr />
+
+  <app-auth />
+
+  <p *appAuth="'admin'" appLog class="protected-content admin">
+    Only Adming should See This
+  </p>
+  <p *appAuth="'user'" class="protected-content unauthenticated">
+    Regular users should See This
+  </p>
+  <p *appAuth="'guest'" class="protected-content authenticated">
+    Guest users should See This
+  </p>
+</main>
